@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: #f8fafc; /* slate-50 */
+    --foreground: #0f172a; /* slate-900 */
+    
+    --card: #ffffff;
+    --card-foreground: #0f172a; /* slate-900 */
+    
+    --primary: #3b82f6; /* blue-500 */
+    --primary-foreground: #ffffff;
+    
+    --muted: #f1f5f9; /* slate-100 */
+    --muted-foreground: #64748b; /* slate-500 */
+    
+    --border: #e2e8f0; /* slate-200 */
+  }
+
+  .dark {
+    --background: #0f172a; /* slate-900 */
+    --foreground: #f8fafc; /* slate-50 */
+    
+    --card: #1e293b; /* slate-800 */
+    --card-foreground: #f8fafc; /* slate-50 */
+    
+    --primary: #3b82f6; /* blue-500 */
+    --primary-foreground: #ffffff;
+    
+    --muted: #334155; /* slate-700 */
+    --muted-foreground: #94a3b8; /* slate-400 */
+    
+    --border: #334155; /* slate-700 */
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground transition-colors duration-200;
+  }
+}
+
+/* Custom scrollbar for webkit */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-muted-foreground rounded-full opacity-50;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-slate-400 dark:bg-slate-500;
+}
