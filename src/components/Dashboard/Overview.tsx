@@ -1,4 +1,4 @@
-import React from 'react';
+
 import { SummaryCards } from './SummaryCards';
 import { BalanceChart } from '../Charts/BalanceChart';
 import { ExpensePieChart } from '../Charts/ExpensePieChart';

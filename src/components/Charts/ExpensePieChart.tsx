@@ -1,4 +1,4 @@
-import React from 'react';
+
 import { ResponsiveContainer, PieChart, Pie, Cell, Tooltip, Legend } from 'recharts';
 import { useFinance } from '../../hooks/useFinance';
 import { Card, CardHeader, CardTitle, CardContent } from '../UI/Card';
@@ -36,7 +36,7 @@ export function ExpensePieChart() {
                 dataKey="value"
                 stroke="none"
               >
-                {data.map((entry, index) => (
+                {data.map((_entry, index) => (
                   <Cell key={`cell-${index}`} fill={COLORS[index % COLORS.length]} />
                 ))}
               </Pie>

@@ -1,4 +1,4 @@
-import React from 'react';
+
 import { LayoutDashboard, Receipt, LineChart, Settings } from 'lucide-react';
 import { cn } from '../../utils/utils';
 

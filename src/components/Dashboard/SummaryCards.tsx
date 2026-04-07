@@ -1,4 +1,4 @@
-import React from 'react';
+
 import { Wallet, TrendingUp, TrendingDown } from 'lucide-react';
 import { Card, CardContent } from '../UI/Card';
 import { useFinance } from '../../hooks/useFinance';

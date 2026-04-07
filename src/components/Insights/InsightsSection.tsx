@@ -1,4 +1,4 @@
-import React from 'react';
+
 import { Lightbulb, AlertCircle, ArrowUpRight, ArrowDownRight } from 'lucide-react';
 import { useFinance } from '../../hooks/useFinance';
 import { formatCurrency } from '../../utils/utils';

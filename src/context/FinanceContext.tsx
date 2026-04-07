@@ -1,4 +1,4 @@
-import React, { createContext, useContext, useEffect, useState, useMemo } from 'react';
+import React, { createContext, useEffect, useState, useMemo } from 'react';
 import type { Transaction, FilterOptions, Role, Theme } from '../types';
 import { useLocalStorage } from '../hooks/useLocalStorage';
 import { mockTransactions } from '../data/mockData';

@@ -1,4 +1,4 @@
-import React from 'react';
+
 import { Moon, Sun, Menu, User, Shield } from 'lucide-react';
 import { useFinance } from '../../hooks/useFinance';
 import { Button } from '../UI/Button';
